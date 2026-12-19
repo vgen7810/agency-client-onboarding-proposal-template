@@ -1,0 +1,21 @@
+Phase,Step,Owner,Target Day,Deliverable,Status
+Contract,Send signed proposal and SOW,Agency,0,Signed SOW,Not started
+Contract,Issue deposit invoice (30-50%),Agency,0,Deposit invoice,Not started
+Contract,Confirm deposit received,Agency,0,Payment confirmation,Not started
+Welcome,Send welcome email and next steps,Agency,1,Welcome email,Not started
+Welcome,Share onboarding questionnaire,Agency,1,Questionnaire link,Not started
+Welcome,Collect account and tool access,Client,1,Access list,Not started
+Welcome,Create shared project folder,Agency,1,Project folder,Not started
+Welcome,Set up communication channel,Agency,1,Channel invite,Not started
+Kickoff,Schedule kickoff meeting,Agency,1,Calendar invite,Not started
+Kickoff,Hold kickoff meeting,Both,2,Kickoff notes,Not started
+Kickoff,Confirm goals and KPIs,Both,2,KPI sheet,Not started
+Kickoff,Confirm stakeholders and approvers,Client,2,Stakeholder list,Not started
+Discovery,Review questionnaire answers,Agency,3,Discovery summary,Not started
+Discovery,Audit current assets and data,Agency,4,Audit report,Not started
+Discovery,Identify quick wins,Agency,4,Quick-win list,Not started
+Plan,Draft 30/60/90-day plan,Agency,5,Project plan,Not started
+Plan,Client approves plan,Client,6,Approved plan,Not started
+Plan,Agree reporting cadence,Both,6,Reporting schedule,Not started
+Delivery,Deliver first quick win,Agency,7,First deliverable,Not started
+Delivery,Day-7 check-in and feedback,Both,7,Check-in notes,Not started
